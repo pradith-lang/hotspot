@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+      <key>PayloadContent</key>
+      <array>
+            <dict>
+                  <key>AutoJoin</key>
+                  <true/>
+                  <key>CaptiveBypass</key>
+                  <false/>
+                  <key>DisplayedOperatorName</key>
+                  <string>Panasonic Avionics Corporation</string>
+				  <key>DomainName</key>
+				  <string>PACwifi.com</string>
+				  <key>NAIRealmNames</key>
+				  <array>
+		          <string>wlan.mnc004.mcc520.3gppnetwork.org</string>
+				  </array>
+				  <key>MCCAndMNCs</key>
+				  <array>
+				  <string>520004</string>
+				  </array>
+                  <key>EAPClientConfiguration</key>
+                  <dict>
+                        <key>AcceptEAPTypes</key>
+                        <array>
+                              <integer>18</integer>
+                        </array>
+                  </dict>
+                  <key>EncryptionType</key>
+                  <string>WPA2</string>
+                  <key>HIDDEN_NETWORK</key>
+                  <false/>
+                  <key>IsHotspot</key>
+                  <true/>
+                  <key>PayloadDescription</key>
+                  <string> Configures access to inflight Wi-Fi using EAP-SIM authentication</string>
+                  <key>PayloadDisplayName</key>
+                  <string>Wi-Fi</string>
+                  <key>PayloadIdentifier</key>
+                  <string>com.apple.wifi.managed.7B75C428-880E-11EE-B9D1-0242AC120002</string>
+                  <key>PayloadType</key>
+                  <string>com.apple.wifi.managed</string>
+                  <key>PayloadUUID</key>
+                  <string>7B75C428-880E-11EE-B9D1-0242AC120002</string>
+                  <key>PayloadVersion</key>
+                  <integer>1</integer>
+                  <key>ProxyType</key>
+                  <string>None</string>
+				  <key>RoamingConsortiumOIs</key>
+				  <array>
+                  <string>000D2E0010</string>
+				  </array>
+				  <key>ServiceProviderRoamingEnabled</key>
+                  <true/>
+            </dict>
+      </array>
+      <key>PayloadDisplayName</key>
+      <string>Roaming Network</string>
+      <key>PayloadIdentifier</key>
+      <string>com.apple.wifi.managed.panasky.2F893D5E-8810-11EE-B9D1-0242AC120002</string>
+      <key>PayloadRemovalDisallowed</key>
+      <false/>
+      <key>PayloadType</key>
+      <string>Configuration</string>
+      <key>PayloadUUID</key>
+      <string>2F893D5E-8810-11EE-B9D1-0242AC120002</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>RemovalDate</key>
+      <date>2050-11-20T00:00:00Z</date>
+</dict>
+</plist>
